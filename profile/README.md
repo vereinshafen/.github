@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vereinshafen/.github/main/profile/banner-dark.png">
+  <img alt="Vereinshafen" src="https://raw.githubusercontent.com/vereinshafen/.github/main/profile/banner-light.png" width="480">
+</picture>
+
 # Vereinshafen
 
 **Klar Schiff im Verein** – eine quelloffene Vereinsverwaltung zum Selbsthosten.
